@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FIBEG 2025 - Festival Bulle d'Encre</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              'fibeg-yellow': '#FFD700',
+              'fibeg-orange': '#FF8C00',
+              'fibeg-red': '#DC143C',
+              'fibeg-dark': '#1a1a1a',
+            },
+            fontFamily: {
+              'comic-header': ['"Bangers"', 'cursive'],
+              'comic-body': ['"Comic Neue"', 'cursive'],
+            },
+            boxShadow: {
+              'comic': '4px 4px 0px 0px rgba(0,0,0,1)',
+              'comic-hover': '6px 6px 0px 0px rgba(0,0,0,1)',
+              'comic-white': '4px 4px 0px 0px rgba(255,255,255,1)',
+            },
+            animation: {
+              blob: "blob 7s infinite",
+              float: "float 6s ease-in-out infinite",
+              wiggle: "wiggle 1s ease-in-out infinite",
+              marquee: "marquee 30s linear infinite",
+            },
+            keyframes: {
+              marquee: {
+                "0%": { transform: "translateX(100%)" },
+                "100%": { transform: "translateX(-100%)" }
+              },
+              float: {
+                "0%, 100%": { transform: "translateY(0)" },
+                "50%": { transform: "translateY(-20px)" }
+              },
+              wiggle: {
+                "0%, 100%": { transform: "rotate(-3deg)" },
+                "50%": { transform: "rotate(3deg)" }
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        scroll-behavior: smooth;
+        transition: background-color 0.3s ease;
+      }
+      .fibeg-pattern {
+        background-color: #fffbeb;
+        background-image: radial-gradient(#fbbf24 1px, transparent 1px);
+        background-size: 20px 20px;
+      }
+      .dark .fibeg-pattern {
+        background-color: #121212;
+        background-image: radial-gradient(#334155 1px, transparent 1px);
+        background-size: 20px 20px;
+      }
+      ::-webkit-scrollbar {
+        width: 12px;
+      }
+      ::-webkit-scrollbar-track {
+        background: black;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #FFD700;
+        border: 3px solid black;
+      }
+    </style>
+
+<link rel="stylesheet" href="/index.css">
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/"
+  }
+}
+</script>
+  <script type="module" crossorigin src="/fibeg26/assets/index-Ck789Kz8.js"></script>
+</head>
+  <body class="fibeg-pattern">
+    <div id="root"></div>
+</body>
+</html>
